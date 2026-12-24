@@ -1,7 +1,7 @@
 {
-  "name": "Sarkari Updates 2027 — Latest Govt Jobs, Results & Admit Cards",
-  "short_name": "Sarkari Updates",
-  "description": "Latest Government Jobs, Online Forms, Results, Admit Cards, Answer Keys, Syllabus, Admissions & Scholarships updated daily.",
+  "name": "Nagriksetu \u2014 Latest Govt Jobs, Results & Admit Card 2027",
+  "short_name": "Nagriksetu",
+  "description": "Nagriksetu \u2014 Latest government jobs, online forms, exam results, admit cards, answer keys, syllabus, admissions & scholarships updated daily in India.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f1f5f9",
@@ -9,7 +9,7 @@
   "lang": "en-IN",
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%231d4ed8'/%3E%3Ctext x='96' y='108' font-family='Arial,sans-serif' font-size='78' font-weight='800' fill='%23ffffff' text-anchor='middle'%3ESU%3C/text%3E%3Ctext x='96' y='152' font-family='Arial,sans-serif' font-size='32' font-weight='700' fill='%23dbeafe' text-anchor='middle'%3E2027%3C/text%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%231d4ed8'/%3E%3Ctext x='96' y='108' font-family='Arial,sans-serif' font-size='78' font-weight='800' fill='%23ffffff' text-anchor='middle'%3ENS%3C/text%3E%3Ctext x='96' y='152' font-family='Arial,sans-serif' font-size='32' font-weight='700' fill='%23dbeafe' text-anchor='middle'%3E2027%3C/text%3E%3C/svg%3E",
       "sizes": "192x192",
       "type": "image/svg+xml",
       "purpose": "any maskable"

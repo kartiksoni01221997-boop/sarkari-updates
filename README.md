@@ -1,4 +1,4 @@
-# Sarkari Updates 2027
+# Nagriksetu — Sarkari Updates Portal 2027
 
 SEO-ready informational portal for Latest Govt Jobs, Results, Admit Cards, Answer Keys, Syllabus, Admissions, and Scholarships.
 
@@ -7,4 +7,4 @@ SEO-ready informational portal for Latest Govt Jobs, Results, Admit Cards, Answe
 - **Robots:** https://kartiksoni01221997-boop.github.io/sarkari-updates/robots.txt
 
 ## Google Search Console Setup
-See [GOOGLE_INDEXING_GUIDE.md](./GOOGLE_INDEXING_GUIDE.md) for step-by-step verification and sitemap submission instructions.
+See [GOOGLE_INDEXING_GUIDE.md](./GOOGLE_INDEXING_GUIDE.md) for verification and sitemap submission instructions.
