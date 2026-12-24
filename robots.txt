@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kartiksoni01221997-boop.github.io/sarkari-updates/sitemap.xml
